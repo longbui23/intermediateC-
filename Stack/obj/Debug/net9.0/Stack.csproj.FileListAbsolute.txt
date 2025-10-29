@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/bin/Debug/net9.0/Stack
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/bin/Debug/net9.0/Stack.deps.json
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/bin/Debug/net9.0/Stack.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/bin/Debug/net9.0/Stack.dll
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/bin/Debug/net9.0/Stack.pdb
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/obj/Debug/net9.0/Stack.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/obj/Debug/net9.0/Stack.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/obj/Debug/net9.0/Stack.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/obj/Debug/net9.0/Stack.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/obj/Debug/net9.0/Stack.dll
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/obj/Debug/net9.0/refint/Stack.dll
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/obj/Debug/net9.0/Stack.pdb
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/obj/Debug/net9.0/Stack.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/intermediateC#/Stack/obj/Debug/net9.0/ref/Stack.dll

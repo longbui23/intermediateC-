@@ -1,0 +1,14 @@
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/bin/Debug/net9.0/GenericList
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/bin/Debug/net9.0/GenericList.deps.json
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/bin/Debug/net9.0/GenericList.runtimeconfig.json
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/bin/Debug/net9.0/GenericList.dll
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/bin/Debug/net9.0/GenericList.pdb
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/obj/Debug/net9.0/GenericList.GeneratedMSBuildEditorConfig.editorconfig
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/obj/Debug/net9.0/GenericList.AssemblyInfoInputs.cache
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/obj/Debug/net9.0/GenericList.AssemblyInfo.cs
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/obj/Debug/net9.0/GenericList.csproj.CoreCompileInputs.cache
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/obj/Debug/net9.0/GenericList.dll
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/obj/Debug/net9.0/refint/GenericList.dll
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/obj/Debug/net9.0/GenericList.pdb
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/obj/Debug/net9.0/GenericList.genruntimeconfig.cache
+/Users/longbui/Downloads/antra/c#/intermediateC#/GenericList/obj/Debug/net9.0/ref/GenericList.dll
